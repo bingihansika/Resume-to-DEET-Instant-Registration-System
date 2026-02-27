@@ -1,0 +1,102 @@
+PRIYA SHARMA
+Software Engineer | Full Stack Developer
+Email: priya.sharma@email.com | Phone: +91-9876543210
+LinkedIn: linkedin.com/in/priya-sharma | GitHub: github.com/priya-sharma
+Address: 42 MG Road, Bangalore, Karnataka 560001
+Date of Birth: 15 March 1998 | Gender: Female
+
+---
+
+PROFESSIONAL SUMMARY
+Motivated and detail-oriented software engineer with 3 years of experience in full-stack web development. Proficient in Python, JavaScript, and cloud technologies. Passionate about building scalable, user-centric applications.
+
+---
+
+WORK EXPERIENCE
+
+Senior Software Engineer
+TechSolutions Pvt Ltd, Bangalore
+June 2022 – Present
+- Led development of a microservices-based e-commerce platform serving 100K+ users
+- Built REST APIs using Python (FastAPI) and deployed on AWS ECS
+- Reduced page load time by 45% through frontend optimizations (React, lazy loading)
+- Mentored 3 junior engineers and conducted code reviews
+Technologies: Python, FastAPI, React, PostgreSQL, AWS, Docker
+
+Software Engineer
+Infosys Limited, Pune
+July 2021 – May 2022 (11 months)
+- Developed and maintained enterprise CRM system using Java Spring Boot
+- Wrote unit and integration tests achieving 85% code coverage
+- Collaborated with cross-functional teams in Agile/Scrum environment
+Technologies: Java, Spring Boot, MySQL, Git, Jenkins
+
+Intern - Software Developer
+StartupHub Technologies, Hyderabad
+January 2021 – June 2021 (6 months)
+- Built RESTful APIs using Node.js and Express
+- Implemented JWT authentication and OAuth 2.0
+Technologies: Node.js, Express, MongoDB, JavaScript
+
+---
+
+EDUCATION
+
+Bachelor of Technology (B.Tech) – Computer Science and Engineering
+VIT University, Vellore
+2017 – 2021 | CGPA: 8.7/10
+
+Higher Secondary Certificate (12th)
+Delhi Public School, New Delhi
+2015 – 2017 | Percentage: 92%
+
+---
+
+TECHNICAL SKILLS
+
+Programming Languages: Python, Java, JavaScript, TypeScript, SQL, Bash
+Web Technologies: React, HTML, CSS, Bootstrap, Node.js, Express, Django, FastAPI
+Databases: PostgreSQL, MySQL, MongoDB, Redis, SQLite
+Cloud & DevOps: AWS (EC2, S3, ECS, Lambda), Docker, Kubernetes, Jenkins, CI/CD
+Tools: Git, GitHub, Jira, Confluence, Postman, VS Code, Linux
+AI/ML: Machine Learning basics, TensorFlow, scikit-learn, Pandas, NumPy
+
+Soft Skills: Communication, Team Leadership, Problem Solving, Time Management, Adaptability
+
+---
+
+CERTIFICATIONS
+
+AWS Certified Developer – Associate (2023)
+Google Cloud Professional Data Engineer (2022)
+Certified Kubernetes Administrator (CKA) – CNCF (2023)
+Oracle Certified Professional Java SE 11 Developer (2021)
+
+---
+
+PROJECTS
+
+1. AI-Powered Resume Parser
+   - Built an NLP pipeline using spaCy and BERT to extract structured data from resumes
+   - Technologies: Python, spaCy, Transformers, FastAPI, React, PostgreSQL
+
+2. Real-Time Chat Application
+   - Developed full-stack chat app with WebSocket support for 10K+ concurrent users
+   - Technologies: Node.js, Socket.io, React, Redis, MongoDB
+
+3. E-Commerce Microservices Platform
+   - Designed distributed system with 8 microservices, Kafka event bus
+   - Technologies: Python, FastAPI, Docker, Kubernetes, Kafka, PostgreSQL
+
+---
+
+LANGUAGES
+English (Proficient), Hindi (Native), Tamil (Conversational)
+
+---
+
+ADDITIONAL INFORMATION
+Nationality: Indian
+Available: Immediately
+Notice Period: 30 days
+Expected CTC: Open to discussion

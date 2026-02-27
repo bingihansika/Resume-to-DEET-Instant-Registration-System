@@ -1,0 +1,76 @@
+{
+  "personal_info": {
+    "full_name": "Priya Sharma",
+    "email": "priya.sharma@email.com",
+    "phone": "+919876543210",
+    "address": "42 MG Road, Bangalore, Karnataka 560001",
+    "date_of_birth": "1998-03-15",
+    "gender": "Female",
+    "linkedin": "linkedin.com/in/priya-sharma",
+    "github": "github.com/priya-sharma"
+  },
+  "education": [
+    {
+      "degree": "B.Tech",
+      "field_of_study": "Computer Science and Engineering",
+      "institution": "VIT University",
+      "year_start": "2017",
+      "year_end": "2021",
+      "grade": "8.7 CGPA"
+    },
+    {
+      "degree": "HSC",
+      "field_of_study": "Science",
+      "institution": "Delhi Public School",
+      "year_start": "2015",
+      "year_end": "2017",
+      "grade": "92%"
+    }
+  ],
+  "experience": [
+    {
+      "company": "TechSolutions Pvt Ltd",
+      "role": "Senior Software Engineer",
+      "start_date": "June 2022",
+      "end_date": "Present",
+      "duration_months": 32
+    },
+    {
+      "company": "Infosys Limited",
+      "role": "Software Engineer",
+      "start_date": "July 2021",
+      "end_date": "May 2022",
+      "duration_months": 11
+    },
+    {
+      "company": "StartupHub Technologies",
+      "role": "Intern - Software Developer",
+      "start_date": "January 2021",
+      "end_date": "June 2021",
+      "duration_months": 6
+    }
+  ],
+  "skills": [
+    {"name": "Python", "category": "technical"},
+    {"name": "Java", "category": "technical"},
+    {"name": "JavaScript", "category": "technical"},
+    {"name": "React", "category": "technical"},
+    {"name": "FastAPI", "category": "technical"},
+    {"name": "PostgreSQL", "category": "technical"},
+    {"name": "AWS", "category": "technical"},
+    {"name": "Docker", "category": "technical"},
+    {"name": "Kubernetes", "category": "technical"},
+    {"name": "Machine Learning", "category": "technical"},
+    {"name": "Communication", "category": "soft"},
+    {"name": "Leadership", "category": "soft"}
+  ],
+  "certifications": [
+    {"name": "AWS Certified Developer – Associate", "year": "2023"},
+    {"name": "Google Cloud Professional Data Engineer", "year": "2022"},
+    {"name": "Certified Kubernetes Administrator", "year": "2023"},
+    {"name": "Oracle Certified Professional Java SE 11", "year": "2021"}
+  ],
+  "languages": ["English", "Hindi", "Tamil"],
+  "resume_type": "Experienced",
+  "total_experience_years": 4.1
+}
